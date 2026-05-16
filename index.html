@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduLearn - TLMO</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a href="#" class="logo"><i class="ti ti-school"></i> EduLearn</a>
+      <div class="nav-links">
+        <a href="#" class="active smt">Home</a>
+        <a href="#courses" class="smt">Courses</a>
+        <a href="#instructors" class="smt">Instructors</a>
+        <a href="#" class="smt">My Learning</a>
+        <a href="#" class="smt">Community</a>
+      </div>
+      <div class="nav-right">
+        <button class="btn btn-fill">Get started</button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#" class="smt">Home</a>
+      <a href="#courses" class="smt">Courses</a>
+      <a href="#instructors" class="smt">Instructors</a>
+      <a href="#" class="smt">My Learning</a>
+      <a href="#" class="smt">Community</a>
+      <div style="display: flex; gap: 8px; margin-top: 8px">
+        <button class="btn btn-outline" style="flex: 1">Sign in</button>
+        <button class="btn btn-fill" style="flex: 1">Get started</button>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <h1>Learn anything.<br /><span>Grow everywhere.</span></h1>
+      <p>
+        Thousands of expert-led courses in programming, design, data science,
+        and more — learn at your own pace.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-fill">Explore courses</button>
+        <button class="btn btn-outline">View demo</button>
+      </div>
+      <div class="search-bar">
+        <i
+          class="ti ti-search"
+          style="color: var(--muted); font-size: 18px"
+        ></i>
+        <input
+          type="text"
+          placeholder="Search for a course, topic, or skill…"
+        />
+        <button class="btn btn-fill">Search</button>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num">50K+</div>
+        <div class="stat-label">Students</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1,200+</div>
+        <div class="stat-label">Courses</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">320+</div>
+        <div class="stat-label">Instructors</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4.8★</div>
+        <div class="stat-label">Avg rating</div>
+      </div>
+    </div>
+
+    <!-- FEATURED BANNER -->
+    <div class="featured">
+      <div class="featured-text">
+        <h2>🎓 New: Full-Stack Web Dev Bootcamp</h2>
+        <p>
+          Go from zero to job-ready in 12 weeks. Covers HTML, CSS, JS, React,
+          Node.js and databases — with live mentorship.
+        </p>
+      </div>
+      <button class="featured-btn">Enroll now — 40% off</button>
+    </div>
+
+    <!-- CATEGORY PILLS -->
+    <div class="categories" style="margin-top: 2.5rem" id="courses">
+      <div class="cat-pill active" onclick="filterCat(this, 'all')">
+        <i class="ti ti-layout-grid"></i> All
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'cs')">
+        <i class="ti ti-code"></i> Programming
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'design')">
+        <i class="ti ti-palette"></i> Design
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'data')">
+        <i class="ti ti-chart-bar"></i> Data Science
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'ml')">
+        <i class="ti ti-brain"></i> AI & ML
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'db')">
+        <i class="ti ti-database"></i> Databases
+      </div>
+      <div class="cat-pill" onclick="filterCat(this, 'cyber')">
+        <i class="ti ti-shield"></i> Cybersecurity
+      </div>
+    </div>
+
+    <!-- COURSES GRID -->
+    <div class="section">
+      <div class="section-header">
+        <span class="section-title">Popular courses</span>
+        <a href="#" class="see-all">See all →</a>
+      </div>
+      <div class="grid" id="courseGrid"></div>
+    </div>
+
+    <!-- INSTRUCTORS -->
+    <div class="section" id="instructors">
+      <div class="section-header">
+        <span class="section-title">Top instructors</span>
+        <a href="#" class="see-all">See all →</a>
+      </div>
+      <div class="instructors-grid" id="instructorGrid"></div>
+    </div>
+
+    <footer>
+      <div class="footer-links">
+        <a href="#">About</a><a href="#courses">Courses</a>
+        <a href="#">Careers</a><a href="#">Terms</a>
+      </div>
+      <div>© 2026 EduLearn TLMO-Edition. Built for learners everywhere.</div>
+    </footer>
+
+    <script src="Js.js"></script>
+  </body>
+</html>
